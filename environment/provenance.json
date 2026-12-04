@@ -1,0 +1,78 @@
+{
+  "source_snapshot": "2026-12-04",
+  "code_unchanged": true,
+  "numeric_projection": "Values unchanged; only listed scalar fields retained; prompts, caches, paths and private runtime metadata omitted.",
+  "files": {
+    "src/esm_vla/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/esm_vla/eval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/esm_vla/memory/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/esm_vla/memory/store.py": "3f79238299c96919b9fd0b61196bb1ba1e03972dd1ec2bd8f4796305853d974b",
+    "src/esm_vla/planning/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/esm_vla/planning/planner.py": "f5a94cef16ee2793fdead444441e58a3426d4d342e6fb60eeb300b8b3934e93a",
+    "src/esm_vla/policies/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/esm_vla/policies/diffusion.py": "43dfeb0ec61553e712df4613ccf8f936b6099503db4bc146cbe30777239b0798",
+    "src/esm_vla/protocol/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/esm_vla/protocol/conditions.py": "06e8623b6cecc1ce8a7af20409080c9184cc85fb3ee5fefa0b28a7de934db85a",
+    "src/esm_vla/run/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/esm_vla/run/rollout.py": "cc59b057e20572a21154c50f24ee81d2cd478f17b006d776467ae7500fbe726d",
+    "src/esm_vla/sim/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/esm_vla/sim/env.py": "ad291e95bd54e6300080be8fb6eceafbe7d82ea669a03fad692005d167e6cdf6",
+    "src/esm_vla/sim/perception.py": "c945592c047bf2dcfcc03351fda06276028bbbb8b95e485f8dd650c0f9def18f",
+    "src/esm_vla/sim/session.py": "fb9972254a2b2ece4bdea4b16872839c9b52f91df611a87ca7374acffee1dc73",
+    "scripts/sim_build_conditions.py": "3f8a1b0d31c21e6c2969484a4b8ba11798080ba5a747ee4a888c6eb6f59ef67d",
+    "scripts/sim_eval.py": "2a72bf053163ed43a3077af345c25a31ff2f8588612562e19db53ac4be6e6b21",
+    "scripts/sim_export.py": "ee5184404f01fadfc3adb1f06e2030e74be2819d6cfd7408535cba53ee532b4c",
+    "scripts/sim_figures.py": "be11c3b0409ef15ce74833f4e43b337b96d4199659ff6a6861547312585280c2",
+    "scripts/sim_holdout.py": "51fe93b16be2f8aa2a0278c256110f3a810ebd05d0ca2d7fc308c20179868473",
+    "scripts/sim_learned.py": "34fd8526588b5cab96ea091d31918fce0d1a0099e158abdaa778fa97485fe8e6",
+    "scripts/sim_plot_learned.py": "b90b16bd1bf68ceb2bb06752437be27ca79cb9cee0b11978564a090157130261",
+    "scripts/sim_preflight.py": "a8c760f5abe64bf084e62fdf0425fde51c5bd53678bf84aec6e5c48ce4eb04b8",
+    "scripts/sim_summary.py": "09af1a906d38c0b5dde2c23da8d01022303e56c06ea4c7ad00ab4d8584671cb5",
+    "tests/test_memory.py": "d86af8f7c8b8b9c2a8ba25b3bb28f3abef399109e49733ea167832e42d9f484d",
+    "analysis/_dbg_event.py": "fbdaaf1317fed1eb0e5e1ef180f70dde9c24675632da763db416f53bad08af01",
+    "analysis/_diag_cf.py": "e91a8cf5677bd8f9585574b39270a56a86cab2490acac09cce9ca8606ebd6f13",
+    "analysis/_diag_policy.py": "726a7dc5a5cd7ca681ca2ede71832ec3dc19df61452791dc20df6f5059f77f7a",
+    "analysis/_rebuild_cond.py": "de1cfb8e4c22773cb218b3baea91fdcf5a8bfcd53a1060834377aa71020e1c54",
+    "analysis/_rebuild_prop.py": "0a5bffb11f5568dc5be7756e902d0cd6eff65392661405f42045b3cac76b2e0e",
+    "01_results/main.jsonl": {
+      "original_sha256": "bff0ff7c752bb7c112bb177ed0519b561ddcc44386940eef69b0d3b9aa513ab2",
+      "published_projection": "data/results/main.jsonl",
+      "rows": 345
+    },
+    "01_results/heldout.jsonl": {
+      "original_sha256": "b0014c41bc1ff8b4c6b69262314caaefbcae3b13247a42a33e1057cb54bc77f0",
+      "published_projection": "data/results/heldout.jsonl",
+      "rows": 80
+    },
+    "01_results/rq2_fixed.jsonl": {
+      "original_sha256": "3ea358663f2dfd10efeccea1f92651b779f68e8f3ee18dfed02aa5210548bf93",
+      "published_projection": "data/results/rq2_fixed.jsonl",
+      "rows": 12
+    },
+    "01_results/rq2_rr.jsonl": {
+      "original_sha256": "2dccfefc090381509c0aac9646822923b07436c10a15cf5df2c5a16ee4348bdc",
+      "published_projection": "data/results/rq2_rr.jsonl",
+      "rows": 12
+    },
+    "02_learned/learned_geo.jsonl": {
+      "original_sha256": "2333f737162c5f8aa852b18a3a18e3644ae6e64747358589b2c03e10750e03c2",
+      "published_projection": "data/results/learned_geo.jsonl",
+      "rows": 20
+    },
+    "02_learned/learned_text.jsonl": {
+      "original_sha256": "293c3e2ab3363ab608bb1d52aed4624b4e68c24ec9bd15812fa11ffa64cfe0c3",
+      "published_projection": "data/results/learned_text.jsonl",
+      "rows": 20
+    },
+    "02_learned/short/learned_geo_A.jsonl": {
+      "original_sha256": "ea3bde543ab65425e9dd1eb879646d76dad9c5f27ce4e12c4061bfa234c85cf4",
+      "published_projection": "data/results/learned_geo_A.jsonl",
+      "rows": 20
+    },
+    "02_learned/short/learned_text_A.jsonl": {
+      "original_sha256": "e2275f7a5bc64eca1e8834682448d4c371a56953d63b9b12d919ed15dc251558",
+      "published_projection": "data/results/learned_text_A.jsonl",
+      "rows": 20
+    }
+  }
+}

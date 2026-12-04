@@ -1,0 +1,3 @@
+# Lightweight memory tests and offline result summaries.
+numpy>=1.26,<3
+pytest>=8

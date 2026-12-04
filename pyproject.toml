@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "esm-vla"
+version = "0.1.0"
+description = "Event-linked spatial memory and reference binding for simulated manipulation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+sim = ["torch==2.7.0", "torchvision==0.22.0", "mani_skill==3.0.1", "sapien==3.0.3", "openai", "matplotlib", "pillow", "scipy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
