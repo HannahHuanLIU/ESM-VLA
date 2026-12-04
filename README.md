@@ -24,6 +24,17 @@ or external benchmark ranking is claimed.
 The implementation is inspired by spatial memory and hierarchical manipulation work.
 It does not integrate the complete DAAAM system or reproduce HSC-VLA's bimanual model.
 
+## Recorded Simulation Frames
+
+![Recorded simulator frames: initial and post-execution states for T1, T2, T4, T5 and the reactive control](docs/images/fig4_simulator_frames.png)
+
+**Recorded simulator frames (paper Figure 4).** Initial states are shown above
+post-execution states for T1 (initial-state restoration), T2 (event-specific
+restoration), T4 (relative spatial relations), T5 (scripted stages), and the
+reactive control. These are representative frames from the supplied figure-generation
+runs, rather than a matched comparison across methods. T5 uses a supplied stage
+sequence; the occlusion/identity task T3 was not run.
+
 ## Recorded Results and Scope
 
 | Method | T1 | T2 | T4 | T5 (stage diagnostic) | Reactive |
@@ -31,6 +42,15 @@ It does not integrate the complete DAAAM system or reproduce HSC-VLA's bimanual 
 | S0 | 0/10 | 0/40 | 0/40 | 0/15 | 9/10 |
 | S1 | 10/10 | 16/40 | 5/40 | 10/15 | 9/10 |
 | S2 | 10/10 | 40/40 | 25/40 | 10/15 | 9/10 |
+
+![Recorded final planar endpoint errors for S0, S1 and S2 on T2 and T4](docs/images/fig5_endpoint_errors.png)
+
+**Recorded endpoint errors (paper Figure 5).** Each point is one recorded trial;
+each task has 40 trials per method organized into 20 two-branch history groups.
+Black bars show medians, and the dashed line marks the 3.5 cm compliance threshold.
+The plot includes every recorded endpoint, not only compliant trials; horizontal
+jitter only separates overlapping points. These measurements concern planar
+endpoints, rather than independently verified stable placement.
 
 Ordinary-task outcomes measure final **planar endpoint compliance at 3.5 cm**, not
 independently verified released, stable placement. T5 has separate stage-local
