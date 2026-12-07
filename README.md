@@ -68,6 +68,27 @@ selection; differing prompts and retrieval interfaces; method-dependent process-
 seeding; a text encoder whose process-hash consistency needs checking; and a signed
 X-motion preflight check requiring correction. See [the implementation notes](docs/REPRODUCIBILITY.md).
 
+### Event-detector threshold sensitivity
+
+We additionally evaluated the released `EventDetector` on seven labeled synthetic
+1-D motion scenarios, with 100 deterministic noise seeds per scenario and a 3x3x3
+grid around the manuscript thresholds (move start, settling, minimum displacement).
+At 12/3.5/20 mm, it detected 797 of 800 labeled relocations, missed three, and
+produced no spurious events in this synthetic suite. Raising the minimum displacement
+threshold to 30 mm yielded 143 missed events out of 800. These are module-level
+synthetic diagnostics, not error rates on the original simulator trials; the archived
+trial logs do not contain per-frame tracked positions. The script and outputs are in
+[`analysis/event_threshold_sensitivity.py`](analysis/event_threshold_sensitivity.py)
+and [`data/threshold_sensitivity/`](data/threshold_sensitivity/). Reproduce it from
+this repository root with:
+
+```bash
+python analysis/event_threshold_sensitivity.py --out data/threshold_sensitivity
+```
+
+The script uses the released detector implementation under `src/esm_vla/memory/store.py`;
+NumPy is required. The CSV contains 18,900 setting/scenario/seed rows.
+
 ## Lightweight Setup and Checks
 
 ```bash

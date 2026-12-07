@@ -34,6 +34,11 @@ conditions and does not jointly recheck all predicates at the final state.
 - Renderer masks and annotated object color assist perception and object selection.
 - Only `relocate` events are detected; no general pick/place/stack event taxonomy is
   implemented. Relative goals are translation-only, not anchor-rotation invariant.
+- The 12 mm move-start, 3.5 mm settling, and 20 mm minimum-displacement thresholds
+  are implementation settings; no documented calibration/optimization record was
+  available. A separate synthetic sensitivity diagnostic is provided in
+  `data/threshold_sensitivity/`. It is not a replay of original trials and cannot
+  establish their missed/spurious-event rates because per-frame tracks were not logged.
 - Confidence is not calibrated. Internal stability defaults are not measured stability.
 - A recorded preflight has a signed X-motion discrepancy and up to approximately
   1.6 cm planar back-projection error. Correct/verify these before stronger claims.
